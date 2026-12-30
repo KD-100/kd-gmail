@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "gmail-web",
+  "name": "Gmail (unofficial)",
+  "version": "0.1.0",
+  "description": "Search and read Gmail in all your accounts, and draft mails that you send yourself, through Gmail's own site in a window. Not made or approved by Google. Agents see nothing until you open an account to them.",
+  "category": "communication",
+  "enabledByDefault": false,
+  "tab": {
+    "title": "Gmail",
+    "description": "Open Gmail, and check what agents drafted.",
+    "icon": "mail",
+    "page": "page.html"
+  },
+  "settingsPage": "page.html",
+  "mcp": {
+    "command": "/bin/sh",
+    "args": [
+      "${extensionDir}/run.sh"
+    ]
+  }
+}
